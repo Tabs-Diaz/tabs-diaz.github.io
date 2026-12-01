@@ -224,7 +224,7 @@ a {
   width: 100%;
 }
 
-/* Existing CSS price chart, unchanged */
+/* Existing CSS price chart */
 .bar-row {
   display: flex;
   align-items: center;
@@ -232,7 +232,7 @@ a {
   margin-bottom: 0.6rem;
 }
 .bar-label {
-  flex: 0 0 8.5rem;
+  flex: 0 0 4.5rem;
   font-family: var(--font-caption);
   font-size: 0.9rem;
 }
@@ -242,8 +242,8 @@ a {
   width: var(--w);
   min-width: 0;
   background: var(--chart-purple);
-  border-radius: 0.3rem;
-  padding: 0.45rem 0.7rem;
+  border-radius: 0rem;
+  padding: 0.45rem 0.4rem;
   white-space: nowrap;
   overflow: hidden;
   transition: width 1s ease;
