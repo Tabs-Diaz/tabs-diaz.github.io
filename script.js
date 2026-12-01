@@ -414,7 +414,7 @@
     }).join("");
 
     host.innerHTML =
-      '<div class="pp-card"><div class="pp-head">U.S. population by Census region</div>' +
+      '<div class="pp-card"><div class="pp-head">U.S. Population by Census Region</div>' +
       svgRegions +
       '<div class="pp-big">' +
       (US / 1e6).toFixed(1) +
